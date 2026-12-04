@@ -2,7 +2,7 @@ export default function StatusBadge({ status }) {
   const map = {
     'To do': ['status-todo', 'To do'],
     'In progress': ['status-progress', 'In progress'],
-    'Review': ['status-review', 'In review'],
+    'Review': ['status-review', 'Review'],
     'Done': ['status-done', 'Done'],
   }
   const [className, label] = map[status] || ['status-todo', status]
